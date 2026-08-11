@@ -1,0 +1,26 @@
+<aside class="profile-sidebar">
+  <div class="profile-photo-frame">
+    <img
+      class="profile-photo"
+      src="{{ '/assets/img/154-DSC00444.jpg' | relative_url }}"
+      onerror="this.onerror=null;this.src='{{ '/assets/img/profile-placeholder.svg' | relative_url }}';"
+      alt="Jayanth Shreekumar at Yosemite National Park"
+    >
+  </div>
+  <div class="profile-name"><strong>Jayanth</strong> Shreekumar</div>
+  <div class="profile-role">ECE PhD Student</div>
+  <div class="profile-affiliation">
+    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+    <a href="https://engineering.purdue.edu/ECE" target="_blank" rel="noopener noreferrer">Purdue University</a>
+  </div>
+  <div class="profile-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> West Lafayette, Indiana</div>
+  <div class="profile-links" aria-label="Social links">
+    <a href="mailto:{{ site.email }}" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+  </div>
+  <div class="contact-note">Email is the best way to reach me.</div>
+  <a class="outline-button" href="{{ '/assets/pdf/Shreekumar_Jayanth_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download CV
+  </a>
+</aside>

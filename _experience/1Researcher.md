@@ -1,14 +1,17 @@
 ---
-title: UCLA
+title: UCLA · Laboratory for Robust Information Systems (LORIS)
 role: Graduate Student Researcher
-from:  April 2023
-to:    December 2023
+from: June 2023
+to: December 2023
+category: academic
+location: Los Angeles, California
 ---
 
 <ul>
-<li>Worked on quantum key distribution - a secure communication protocol for information reconciliation between two users.</li>
-<li>Utilized LDPC codes to perform efficient decoding of information. Used Slepian Wolf coding and multi-layer coding scheme to perform layer-wise decoding for increased performance.</li>
-<li>Implemented simulated annealing to find the optimal set of parameters.</li>
-<li>Modelled the quantum key distribution channel using probability, linear algebra, and machine learning as a mixture of two Gaussians and a uniform distribution.</li>
-<li>Wrote bash scripts to run simulations on the UCLA Hoffman supercomputer.</li>
+<li>Researched quantum key distribution and secure information reconciliation between two users.</li>
+<li>Used LDPC codes, Slepian-Wolf coding, and a multilayer coding scheme for efficient layer-wise decoding.</li>
+<li>Implemented simulated annealing to optimize system parameters.</li>
+<li>Modelled the quantum key distribution channel as a mixture of two Gaussians and a uniform distribution using probability, linear algebra, and machine learning.</li>
+<li>Wrote Bash scripts to run simulations on the UCLA Hoffman supercomputer and contributed as second author to a journal manuscript.</li>
 </ul>
+<p class="skill-line"><strong>Skills:</strong> Python · C++ · Bash · Probability · Linear Algebra · Error-Correction Coding</p>

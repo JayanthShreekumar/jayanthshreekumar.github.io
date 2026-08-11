@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Jayanth Shreekumar</title>
+  <desc id="desc">Profile placeholder with the initials JS</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2b24"/>
+      <stop offset="1" stop-color="#0b1210"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="140" fill="none" stroke="#4ade80" stroke-width="3" opacity=".45"/>
+  <text x="200" y="226" fill="#4ade80" font-family="Inter, Arial, sans-serif" font-size="96" font-weight="700" text-anchor="middle">JS</text>
+</svg>

@@ -1,11 +1,13 @@
 ---
-title: UCLA
+title: UCLA · Department of Radiation Oncology
 role: Graduate Student Researcher
-from:  October 2022
-to:    November 2022
+from: October 2022
+to: November 2022
+category: academic
+location: Los Angeles, California
 ---
 
 <ul>
-<li>Image registration of MRI images. Generated a demo dataset to perform training of LAPNet network that automatically finds motion field vectors between two successive MRI images.</li>
-<li>Used the Local All-Pass (LAP) estimation technique to obtain motion field vectors between MRI slices to use for training.</li>
+<li>Worked on MRI image registration and generated a demonstration dataset to train LAPNet to estimate motion-field vectors between successive MRI images.</li>
+<li>Used Local All-Pass (LAP) estimation to obtain motion-field vectors between MRI slices for training.</li>
 </ul>

@@ -1,12 +1,16 @@
 ---
 title: Advanced Micro Devices (AMD)
-role: Performance Engineer Intern
-from:  June 2022
-to:    September 2022
+role: Performance Engineering Intern
+from: June 2022
+to: September 2022
+category: industry
+location: Austin, Texas
 ---
 
 <ul>
-<li>Worked on benchmarking 3rd generation AMD EPYC server processors for machine learning workloads.</li>
-<li>Performed tuning & optimization, leading to a performance increase of 10%, while simultaneously decreasing system cost.</li>
-<li>Worked on TPCx-AI single node benchmark and MLPerf DLRM Recommendation Inference benchmark.</li>
+<li>Benchmarked third-generation AMD EPYC Milan processors for machine-learning workloads using TPCx-AI and the MLPerf DLRM recommendation inference benchmark.</li>
+<li>Improved TPCx-AI benchmark performance by 10% through system and BIOS tuning while reducing hardware cost without sacrificing performance.</li>
+<li>Distributed the DLRM workload across 64 processor cores for greater efficiency.</li>
+<li>Completed the AMD EPYC certification covering data centers, AMD CPUs and GPUs, and EPYC architecture.</li>
 </ul>
+<p class="skill-line"><strong>Skills:</strong> Python · Bash · Jira · GitHub</p>

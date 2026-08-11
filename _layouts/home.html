@@ -1,14 +1,9 @@
 ---
 layout: default
 ---
-
-<div class="home">
-  {%- if page.title -%}
-  <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-  </header>
-  {%- endif -%}
-
-  {{ content }}
-
+<div class="site-layout">
+  {%- include sidebar.html -%}
+  <main class="content-area">
+    {{ content }}
+  </main>
 </div>

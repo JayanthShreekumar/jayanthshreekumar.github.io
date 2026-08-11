@@ -1,13 +1,16 @@
 ---
 title: Perfios Software Solutions Private Limited
-role: Technical Intern - Data Science
-from:  January 2021
-to:    July 2021
+role: Data Science and Machine Learning Intern
+from: January 2021
+to: July 2021
+category: industry
+location: Bangalore, India
 ---
 
 <ul>
-<li>Leading FinTech company funded by Warburg Pincus and Bessemer Venture Partners.</li>
-<li>Worked on <strong>table structure recognition</strong> of bank statements using graph neural networks in TensorFlow, Python.</li>
-<li>Developed a sampling algorithm for efficient training of deep neural networks on table documents.</li>
-<li>Utilized Tesseract OCR for text recognition. Created code to build a pipeline to test the network on new images and to obtain evaluation metrics for quantifying its performance.</li>
+<li>Worked on automatic table-structure recognition for bank statements using deep learning to convert images into machine-readable formats such as CSV.</li>
+<li>Developed a sampling algorithm for efficient graph neural network training on bank statements and built an inference pipeline for new image samples.</li>
+<li>Combined Tesseract OCR language features with CNN image features as graph neural network inputs.</li>
+<li>Measured model performance using precision and accuracy and presented the findings.</li>
 </ul>
+<p class="skill-line"><strong>Skills:</strong> Python · TensorFlow · NumPy · Deep Learning</p>
