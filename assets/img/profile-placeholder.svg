@@ -8,6 +8,6 @@
     </linearGradient>
   </defs>
   <rect width="400" height="400" fill="url(#bg)"/>
-  <circle cx="200" cy="200" r="140" fill="none" stroke="#4ade80" stroke-width="3" opacity=".45"/>
-  <text x="200" y="226" fill="#4ade80" font-family="Inter, Arial, sans-serif" font-size="96" font-weight="700" text-anchor="middle">JS</text>
+  <circle cx="200" cy="200" r="140" fill="none" stroke="#7fa88e" stroke-width="3" opacity=".45"/>
+  <text x="200" y="226" fill="#7fa88e" font-family="Inter, Arial, sans-serif" font-size="96" font-weight="700" text-anchor="middle">JS</text>
 </svg>
