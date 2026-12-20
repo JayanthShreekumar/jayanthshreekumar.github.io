@@ -13,9 +13,9 @@ title: About
 <div class="bio">
   <p>Hi! I am a PhD student in Electrical and Computer Engineering at <a target="_blank" rel="noopener noreferrer" href="https://engineering.purdue.edu/ECE">Purdue University</a>, advised by <a target="_blank" rel="noopener noreferrer" href="https://polytechnic.purdue.edu/profile/sbrunswi">Sabine Brunswicker</a>.</p>
 
-  <p>I currently work on anomaly detection for engine health monitoring using variational autoencoders for sensor reconstruction and interventional simulation. My earlier research modeled cognitive state as an autoregressive time series using EEG-derived targets and exogenous ocular features. That work led to <em>NARCOX</em>, a wavelet-based transformer published in <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1016/j.neucom.2026.133118">Neurocomputing</a>.</p>
+  <p>I currently work on <a target="_blank" rel="noopener noreferrer" href="https://anonymous.4open.science/w/anon_repo_1-7197/index.html">anomaly detection for engine health monitoring</a> using variational autoencoders for sensor reconstruction and interventional simulation. My earlier research modeled cognitive state as an autoregressive time series using EEG-derived targets and exogenous ocular features. That work led to <em>NARCOX</em>, a wavelet-based transformer published in <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1016/j.neucom.2026.133118">Neurocomputing</a>.</p>
 
-  <p>Before Purdue, I completed an M.S. in Electrical and Computer Engineering at <a target="_blank" rel="noopener noreferrer" href="https://www.ee.ucla.edu/">UCLA</a> and a B.Tech. in Electronics and Communication Engineering, with a minor in Computer Science, at <a target="_blank" rel="noopener noreferrer" href="https://ec.pes.edu/">PES University</a>.</p>
+  <p>Before Purdue, I completed an M.S. in Electrical and Computer Engineering at <a target="_blank" rel="noopener noreferrer" href="https://www.ee.ucla.edu/">UCLA</a> and a B.Tech. in Electronics and Communication Engineering with a minor in Computer Science at <a target="_blank" rel="noopener noreferrer" href="https://ec.pes.edu/">PES University</a>.</p>
 </div>
 
 <h2 class="section-title">Research Interests</h2>
