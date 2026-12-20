@@ -88,8 +88,9 @@ img { max-width: 100%; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.72);
-  transform-origin: 42% 40%;
+  object-position: 10% center;
+  transform: scale(1.45);
+  transform-origin: 50% 65%;
 }
 .profile-name { font-size: 1.3rem; margin-bottom: .15rem; }
 .profile-role { color: var(--muted); font-size: .9rem; line-height: 1.45; }
