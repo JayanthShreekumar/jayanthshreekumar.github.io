@@ -4,9 +4,20 @@ title: Publications
 permalink: /publications/
 ---
 
-<p class="page-intro">Peer-reviewed research across time-series modeling, cognitive state estimation, quantum key distribution, and visual speech recognition.</p>
+<p class="page-intro">Publications and manuscripts under review across time-series modeling, causal reasoning, cognitive state estimation, quantum key distribution, and visual speech recognition.</p>
 
-<h2 class="year-heading">2026</h2>
+<h2 class="year-heading">Under Review</h2>
+<article class="publication-detail-card">
+  <div class="publication-mark">PIC-VAE</div>
+  <div class="card-content">
+    <h2>PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection</h2>
+    <p class="authors"><strong>Jayanth Shreekumar</strong>, Sabine Brunswicker</p>
+    <p class="venue">Under review</p>
+    <div class="card-actions"><a href="https://anonymous.4open.science/w/anon_repo_1-7197/index.html" target="_blank" rel="noopener noreferrer">Project Website</a></div>
+  </div>
+</article>
+
+<h2 class="year-heading publication-year">2026</h2>
 <article class="publication-detail-card">
   <div class="publication-mark">NCM</div>
   <div class="card-content">
